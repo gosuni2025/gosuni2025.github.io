@@ -15,6 +15,7 @@ export default defineConfig({
                 manualRiceSorting: resolve(__dirname, 'manual-rice-sorting.html'),
                 taikyokuBattleline: resolve(__dirname, 'taikyoku-battleline.html'),
                 manifestationRecordWar: resolve(__dirname, 'manifestation-record-war.html'),
+                solitairePress: resolve(__dirname, 'solitaire-press.html'),
                 solitaireMasquerade: resolve(__dirname, 'solitaire-masquerade.html'),
                 neonLogic: resolve(__dirname, 'neon-logic.html'),
                 orbbound: resolve(__dirname, 'orbbound.html'),
