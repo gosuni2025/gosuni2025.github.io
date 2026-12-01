@@ -1,41 +1,94 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Solitaire Masquerade | Gosuni Press Kit</title>
-  <meta name="description" content="Screenshots, artwork, store links and review copies for Gosuni’s offline solitaire combat RPG on iOS and Android.">
+  <title>Solitaire Masquerade | Gosuni2025 Press Kit</title>
+  <meta name="description" content="Press kit for Solitaire Masquerade: description, store facts, screenshots and icon in Korean, English and Japanese.">
   <link rel="canonical" href="https://gosuni.com/solitaire-press.html">
+  <link rel="icon" type="image/png" href="/assets/logo-white-bg.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gosuni2025">
+  <meta property="og:title" content="Solitaire Masquerade | Gosuni2025 Press Kit">
+  <meta property="og:description" content="Press kit for Solitaire Masquerade: description, store facts, screenshots and icon in Korean, English and Japanese.">
+  <meta property="og:url" content="https://gosuni.com/solitaire-press.html">
   <meta property="og:image" content="https://gosuni.com/assets/solitaire-masquerade/screenshot-battle.jpg">
-  <style>
-    :root { color-scheme: dark; background: #10231e; color: #faf3dc; font: 1.05rem/1.6 system-ui,sans-serif; }
-    body { max-width: 58rem; margin: auto; padding: 2rem clamp(1rem,5vw,4rem) 4rem; }
-    a { color: #f2ce89; text-underline-offset: .2em; }
-    h1,h2 { font-family: Georgia,serif; line-height: 1.15; } h1 { font-size: clamp(2.5rem,8vw,5rem); margin-bottom: .4em; }
-    h2 { margin-top: 1.7em; } p { max-width: 70ch; }
-    .gallery { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,20rem),1fr)); gap: 1.4rem; }
-    figure { margin: 0; } img { display: block; width: 100%; height: auto; border-radius: .3rem; }
-    figcaption { padding-top: .4em; } .download { display:inline-block; padding:.6em 1em; background:#f2ce89; color:#17251d; border-radius:.3em; font-weight:650; }
-  </style>
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    // Language: ?lang= → saved site language → browser language → English.
+    (function () {
+      var supported = ["ko","en","ja"];
+      var pick = function (v) {
+        v = String(v || '').replace('_', '-');
+        if (supported.indexOf(v) >= 0) return v;
+        var base = v.toLowerCase().slice(0, 2);
+        if (base === 'zh') {
+          var zh = /-(hant|tw|hk|mo)/i.test(v) ? 'zh-TW' : 'zh-CN';
+          return supported.indexOf(zh) >= 0 ? zh : null;
+        }
+        return supported.indexOf(base) >= 0 ? base : null;
+      };
+      var saved = null;
+      try { saved = localStorage.getItem('gosuni2025.language'); } catch (e) {}
+      var lang = pick(new URLSearchParams(location.search).get('lang')) || pick(saved) || pick(navigator.language) || 'en';
+      document.documentElement.setAttribute('data-lang', lang);
+      document.documentElement.lang = lang;
+    })();
+  </script>
+  <link rel="stylesheet" crossorigin href="/assets/press-BW62l70X.css">
 </head>
-<body><main>
-  <nav aria-label="Game"><a href="/solitaire-masquerade.html">Solitaire Masquerade official site</a></nav>
-  <h1>Solitaire Masquerade</h1>
-  <p>At a Victorian masquerade, your opponent shows their next move before you play. With a seven on the pile, do you take the six or the eight? Each card in the chain fuels an attack or a block. The suit you finish on can turn an enemy’s weakness to your advantage.</p>
-  <p>Choose a relic after each victory, buy potions at the apothecary and stop at the inn before the boss. An illustrated chronicle records the journey when your run ends.</p>
-  <h2>Game details</h2>
-  <p>Developed by Gosuni in South Korea. Single-player, offline solitaire RPG for iOS and Android. One-time purchase, with no ads or in-app purchases. The US iOS edition launched October 20, 2026 and is priced at US$0.99.</p>
-  <p><a href="https://apps.apple.com/us/app/id6821369682">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.gosuni.solitairemasquerade">Google Play</a></p>
-  <h2>Press images</h2>
-  <p><a class="download" href="/assets/solitaire-masquerade/solitaire-masquerade-press.zip" download>Download screenshots, logo and icon (.zip)</a></p>
-  <div class="gallery">
-    <figure><a href="/assets/solitaire-masquerade/screenshot-battle.jpg"><img src="/assets/solitaire-masquerade/screenshot-battle.jpg" width="1280" height="719" alt="Card combat at the masquerade"></a><figcaption>Card combat at the masquerade</figcaption></figure>
-    <figure><a href="/assets/solitaire-masquerade/screenshot-reward.jpg"><img src="/assets/solitaire-masquerade/screenshot-reward.jpg" width="1280" height="719" alt="Choosing a relic after battle"></a><figcaption>Choosing a relic after battle</figcaption></figure>
-    <figure><a href="/assets/solitaire-masquerade/screenshot-shop.jpg"><img src="/assets/solitaire-masquerade/screenshot-shop.jpg" width="1280" height="719" alt="Potions at the apothecary"></a><figcaption>Potions at the apothecary</figcaption></figure>
-    <figure><a href="/assets/solitaire-masquerade/screenshot-rest.jpg"><img src="/assets/solitaire-masquerade/screenshot-rest.jpg" width="1280" height="719" alt="A stop at the inn"></a><figcaption>A stop at the inn</figcaption></figure>
-  </div>
-  <h2>Press contact and review copies</h2>
-  <p>Email <a href="mailto:gosuni2025@gmail.com">gosuni2025@gmail.com</a> with your preferred store to request a review copy.</p>
-  <p><a href="https://www.youtube.com/@gosuni2025">Gosuni on YouTube</a> · <a href="https://x.com/gosuni2025">Gosuni on X</a></p>
-</main></body>
+<body>
+  <header class="topbar">
+    <a href="/" class="brand"><img src="/assets/logo-transparent-white.png" alt="Gosuni2025" height="32"></a>
+    <nav class="langs" aria-label="Language"><button type="button" data-set-lang="ko" lang="ko">한국어</button><button type="button" data-set-lang="en" lang="en">English</button><button type="button" data-set-lang="ja" lang="ja">日本語</button></nav>
+  </header>
+  <main>
+
+    <p class="crumb"><a href="/press.html">← <span lang="ko" data-l="ko">전체 프레스킷</span><span lang="en" data-l="en">All press kits</span><span lang="ja" data-l="ja">プレスキット一覧</span></a></p>
+
+    <section class="game" id="solitaire-masquerade" aria-labelledby="solitaire-masquerade-title">
+      <header class="game-head">
+        <a href="/assets/solitaire-masquerade/icon-512.jpg"><img class="game-icon" src="/assets/solitaire-masquerade/icon-512.jpg" width="512" height="512" alt="Solitaire Masquerade App icon"></a>
+        <div>
+          <h1 id="solitaire-masquerade-title"><span lang="ko" data-l="ko">솔리테어 마스커레이드</span><span lang="en" data-l="en">Solitaire Masquerade</span><span lang="ja" data-l="ja">ソリティア・マスカレード</span></h1>
+          <p class="tagline"><span lang="ko" data-l="ko">빅토리아풍 가면 무도회에서 펼쳐지는 솔리테어 로그라이크</span><span lang="en" data-l="en">A solitaire roguelike at a Victorian masquerade</span><span lang="ja" data-l="ja">ヴィクトリア朝の仮面舞踏会で繰り広げるソリティア・ローグライク</span></p>
+        </div>
+      </header>
+      <div class="game-grid">
+        <div class="game-copy"><p lang="ko" data-l="ko">가면 무도회의 상대는 다음 수를 먼저 보여 줍니다. 더미 위에 7이 있다면 6을 가져갈까요, 8을 가져갈까요? 숫자가 하나 차이 나는 카드를 이어 갈 때마다 공격과 방어의 에너지가 쌓이고, 마지막에 고른 문양이 적의 약점을 내 편으로 돌릴 수 있습니다. 승리마다 유물을 고르고, 약재상에서 물약을 사고, 보스 전에는 여관에서 쉬어 가세요. 여정이 끝나면 삽화가 담긴 연대기가 남습니다.</p><p lang="en" data-l="en">At a Victorian masquerade, your opponent shows their next move before you play. With a seven on the pile, do you take the six or the eight? Each card in the chain fuels an attack or a block, and the suit you finish on can turn an enemy’s weakness to your advantage. Choose a relic after each victory, buy potions at the apothecary and stop at the inn before the boss. An illustrated chronicle records the journey when your run ends.</p><p lang="ja" data-l="ja">ヴィクトリア朝の仮面舞踏会では、相手が先に次の一手を見せてきます。場札が7なら、6を取るか、8を取るか。ひとつ違いのカードをつなぐたびに攻撃と防御のエネルギーがたまり、最後に選んだスートが敵の弱点を味方につけることも。勝利のたびに遺物を選び、薬屋でポーションを買い、ボスの前には宿屋でひと休み。冒険の終わりには、挿絵入りの年代記が残ります。</p></div>
+        <dl class="facts"><div><dt><span lang="ko" data-l="ko">장르</span><span lang="en" data-l="en">Genre</span><span lang="ja" data-l="ja">ジャンル</span></dt><dd><span lang="ko" data-l="ko">솔리테어 로그라이크 · 카드 RPG</span><span lang="en" data-l="en">Solitaire roguelike · card RPG</span><span lang="ja" data-l="ja">ソリティア・ローグライク · カードRPG</span></dd></div><div><dt><span lang="ko" data-l="ko">플랫폼</span><span lang="en" data-l="en">Platforms</span><span lang="ja" data-l="ja">プラットフォーム</span></dt><dd>App Store · Google Play · ONE Store</dd></div><div><dt><span lang="ko" data-l="ko">가격</span><span lang="en" data-l="en">Price</span><span lang="ja" data-l="ja">価格</span></dt><dd><span lang="ko" data-l="ko">유료 · ₩1,400 / US$0.99 / ¥150 · 광고·인앱 결제 없음</span><span lang="en" data-l="en">Premium · US$0.99 / ₩1,400 / ¥150 · no ads, no in-app purchases</span><span lang="ja" data-l="ja">買い切り · ¥150 / US$0.99 / ₩1,400 · 広告・アプリ内課金なし</span></dd></div><div><dt><span lang="ko" data-l="ko">첫 출시</span><span lang="en" data-l="en">First release</span><span lang="ja" data-l="ja">初回リリース</span></dt><dd><time datetime="2026-10-20">2026-10-20</time></dd></div><div><dt><span lang="ko" data-l="ko">지원 언어</span><span lang="en" data-l="en">Languages</span><span lang="ja" data-l="ja">対応言語</span></dt><dd><span lang="ko" data-l="ko">한국어, 영어, 일본어, 중국어(간체·번체), 스페인어, 독일어, 프랑스어, 이탈리아어, 브라질 포르투갈어, 폴란드어</span><span lang="en" data-l="en">Korean, English, Japanese, Chinese (Simplified &amp; Traditional), Spanish, German, French, Italian, Brazilian Portuguese, Polish</span><span lang="ja" data-l="ja">韓国語、英語、日本語、中国語（簡体字・繁体字）、スペイン語、ドイツ語、フランス語、イタリア語、ブラジルポルトガル語、ポーランド語</span></dd></div></dl>
+      </div>
+      <p class="actions"><a class="download" href="/assets/solitaire-masquerade/solitaire-masquerade-press.zip" download><span lang="ko" data-l="ko">스크린샷·아이콘 내려받기 (.zip)</span><span lang="en" data-l="en">Download screenshots and icon (.zip)</span><span lang="ja" data-l="ja">スクリーンショット・アイコンをダウンロード（.zip）</span></a><a class="store" href="https://apps.apple.com/app/id6821369682" target="_blank" rel="noopener">App Store</a><a class="store" href="https://play.google.com/store/apps/details?id=com.gosuni.solitairemasquerade" target="_blank" rel="noopener">Google Play</a><a class="store" href="https://m.onestore.co.kr/v2/ko-kr/app/0001010052" target="_blank" rel="noopener">ONE Store</a><a href="/solitaire-masquerade.html"><span lang="ko" data-l="ko">공식 페이지</span><span lang="en" data-l="en">Official page</span><span lang="ja" data-l="ja">公式ページ</span> ↗</a></p>
+      <div class="gallery">
+        <figure><a href="/assets/solitaire-masquerade/screenshot-battle.jpg"><img src="/assets/solitaire-masquerade/screenshot-battle.jpg" width="1280" height="719" loading="lazy" alt="Solitaire Masquerade – Card combat at the masquerade"></a><figcaption><span lang="ko" data-l="ko">가면 무도회의 카드 전투</span><span lang="en" data-l="en">Card combat at the masquerade</span><span lang="ja" data-l="ja">仮面舞踏会のカードバトル</span> <small>1280×719</small></figcaption></figure>
+        <figure><a href="/assets/solitaire-masquerade/screenshot-reward.jpg"><img src="/assets/solitaire-masquerade/screenshot-reward.jpg" width="1280" height="720" loading="lazy" alt="Solitaire Masquerade – Choosing a relic after battle"></a><figcaption><span lang="ko" data-l="ko">전투 후 유물 고르기</span><span lang="en" data-l="en">Choosing a relic after battle</span><span lang="ja" data-l="ja">バトル後の遺物選択</span> <small>1280×720</small></figcaption></figure>
+        <figure><a href="/assets/solitaire-masquerade/screenshot-shop.jpg"><img src="/assets/solitaire-masquerade/screenshot-shop.jpg" width="1280" height="720" loading="lazy" alt="Solitaire Masquerade – Potions at the apothecary"></a><figcaption><span lang="ko" data-l="ko">약재상의 물약</span><span lang="en" data-l="en">Potions at the apothecary</span><span lang="ja" data-l="ja">薬屋のポーション</span> <small>1280×720</small></figcaption></figure>
+        <figure><a href="/assets/solitaire-masquerade/screenshot-rest.jpg"><img src="/assets/solitaire-masquerade/screenshot-rest.jpg" width="1280" height="720" loading="lazy" alt="Solitaire Masquerade – A stop at the inn"></a><figcaption><span lang="ko" data-l="ko">여관에서 쉬어 가기</span><span lang="en" data-l="en">A stop at the inn</span><span lang="ja" data-l="ja">宿屋でひと休み</span> <small>1280×720</small></figcaption></figure>
+        <figure><a href="/assets/solitaire-masquerade/title-logo.webp"><img src="/assets/solitaire-masquerade/title-logo.webp" width="1000" height="349" loading="lazy" alt="Solitaire Masquerade – Title logo"></a><figcaption><span lang="ko" data-l="ko">타이틀 로고</span><span lang="en" data-l="en">Title logo</span><span lang="ja" data-l="ja">タイトルロゴ</span> <small>1000×349</small></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title"><span lang="ko" data-l="ko">보도 문의와 리뷰 코드</span><span lang="en" data-l="en">Press contact and review copies</span><span lang="ja" data-l="ja">プレスお問い合わせ・レビュー用コード</span></h2>
+      <p lang="ko" data-l="ko">인터뷰, 추가 자료, 리뷰용 코드가 필요하시면 원하시는 게임과 스토어를 적어 이메일로 연락해 주세요.</p><p lang="en" data-l="en">For interviews, additional material or review copies, email us with the game and the store you prefer.</p><p lang="ja" data-l="ja">インタビュー、追加素材、レビュー用コードをご希望の場合は、ゲーム名とご希望のストアを添えてメールでご連絡ください。</p>
+      <p><a href="mailto:gosuni2025@gmail.com">gosuni2025@gmail.com</a> · <a href="https://www.youtube.com/@gosuni2025">YouTube</a> · <a href="https://x.com/gosuni2025">X</a></p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025–2026 Gosuni2025 · <a href="/">gosuni.com</a> · <a href="/press.html"><span lang="ko" data-l="ko">전체 프레스킷</span><span lang="en" data-l="en">All press kits</span><span lang="ja" data-l="ja">プレスキット一覧</span></a> · <a href="/streaming.html"><span lang="ko" data-l="ko">방송·영상 가이드라인</span><span lang="en" data-l="en">Streaming &amp; Video Guidelines</span><span lang="ja" data-l="ja">配信・動画投稿ガイドライン</span></a></p>
+  </footer>
+  <script>
+    document.querySelectorAll('[data-set-lang]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        var lang = button.getAttribute('data-set-lang');
+        document.documentElement.setAttribute('data-lang', lang);
+        document.documentElement.lang = lang;
+        try { localStorage.setItem('gosuni2025.language', lang); } catch (e) {}
+        var url = new URL(location.href);
+        url.searchParams.set('lang', lang);
+        history.replaceState(null, '', url);
+      });
+    });
+  </script>
+</body>
 </html>
