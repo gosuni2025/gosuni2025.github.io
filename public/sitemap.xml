@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gosuni.com/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://gosuni.com/taikyoku-battleline.html</loc>
@@ -51,6 +51,18 @@
   <url>
     <loc>https://gosuni.com/brand.html</loc>
     <lastmod>2026-06-24</lastmod>
+  </url>
+  <url>
+    <loc>https://gosuni.com/press.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://gosuni.com/streaming.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://gosuni.com/solitaire-press.html</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://gosuni.com/hall-of-glory.html</loc>

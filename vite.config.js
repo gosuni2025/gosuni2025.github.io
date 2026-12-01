@@ -16,6 +16,8 @@ export default defineConfig({
                 taikyokuBattleline: resolve(__dirname, 'taikyoku-battleline.html'),
                 manifestationRecordWar: resolve(__dirname, 'manifestation-record-war.html'),
                 solitairePress: resolve(__dirname, 'solitaire-press.html'),
+                press: resolve(__dirname, 'press.html'),
+                streaming: resolve(__dirname, 'streaming.html'),
                 solitaireMasquerade: resolve(__dirname, 'solitaire-masquerade.html'),
                 neonLogic: resolve(__dirname, 'neon-logic.html'),
                 orbbound: resolve(__dirname, 'orbbound.html'),

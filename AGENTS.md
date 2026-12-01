@@ -18,6 +18,8 @@
 | `terms.html` | 서비스 이용약관 |
 | `support.html` | 고순이2025 공용 고객센터 |
 | `brand.html` | 고순이2025 브랜드 안내 |
+| `press.html`, `solitaire-press.html` | 한·영·일 프레스킷. 직접 고치지 말고 `scripts/press/press-data.mjs` 수정 후 `npm run press`로 재생성(이미지 zip 포함) |
+| `streaming.html` | 6개 언어 방송·영상 가이드라인. `scripts/press/streaming-data.mjs` 수정 후 `npm run press`로 재생성 |
 | `vite.config.js` | Vite 빌드 설정 (멀티 페이지) |
 
 ## 랄프모드 운영 지침
